@@ -32,9 +32,9 @@ def test_an_unknown_block_is_an_error() -> None:
         report.filled("<!-- BEGIN generated:weather -->\n<!-- END generated:weather -->", {})
 
 
-@pytest.mark.parametrize(("value", "text"), [(3.55, "+3.5 %"), (-3.03, "−3.0 %"), (0.04, "0.0 %"), (-0.04, "0.0 %")])
+@pytest.mark.parametrize(("value", "text"), [(3.55, "+3.5"), (-3.03, "−3.0"), (0.04, "0.0"), (-0.04, "0.0")])
 def test_changes_have_a_sign(value: float, text: str) -> None:
-    assert report.change(value) == text
+    assert report.change(value) == f"{text}{report.NBSP}%"
 
 
 def test_the_words_of_the_summary_are_true() -> None:
@@ -56,8 +56,8 @@ def test_sentences_written_by_hand_are_true() -> None:
         rows = [r for r in tables["months"] if (r["who"], r["where"]) == ("apps", where) and not r["month"].startswith("2024")]
         return 100 * sum(r["matched"] for r in rows) / sum(r["trips"] for r in rows)
 
-    shares = f"{compared('inside'):.0f} % of the app trips in the charged area and for {compared('far'):.0f} % of those far away"
-    assert shares in text
+    inside, far = (report.size(compared(where), 0) for where in ("inside", "far"))
+    assert f"holds for {inside} of the app trips in the charged area and for {far} of those far away" in text
 
     def by_block(period: str, *, weekend: bool) -> dict[int, float]:
         def of(start: int, end: int) -> dict[str, float]:

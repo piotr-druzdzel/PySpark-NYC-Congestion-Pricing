@@ -21,6 +21,8 @@ NAMES = {
 
 Tables = Mapping[str, Sequence[Mapping[str, Any]]]
 
+NBSP = "\N{NO-BREAK SPACE}"  # keeps a number and its unit on one line
+
 
 def load(results: Path) -> dict[str, list[analysis.Row]]:
     """All tables of a folder, by the name of the file."""
@@ -38,12 +40,12 @@ def markdown(columns: Sequence[str], rows: Sequence[Sequence[object]]) -> str:
 def change(value: float, digits: int = 1) -> str:
     """+3.6 % or −3.0 %, with a real minus sign; 0.0 % without a sign."""
     text = f"{value:+.{digits}f}"
-    return (text[1:] if float(text) == 0 else text.replace("-", "−")) + " %"
+    return (text[1:] if float(text) == 0 else text.replace("-", "−")) + f"{NBSP}%"
 
 
 def size(value: float, digits: int = 1) -> str:
     """The same without a sign, for sentences that say "faster" or "slower" themselves."""
-    return f"{abs(value):.{digits}f} %"
+    return f"{abs(value):.{digits}f}{NBSP}%"
 
 
 def period(tables: Tables, name: str) -> Mapping[str, Any]:
@@ -90,7 +92,7 @@ def periods(tables: Tables) -> str:
             NAMES[r["period"]],
             f"**{change(r['gap'])}**",
             change(r["others_mean"]),
-            f"{change(r['others_low'])} to {change(r['others_high'])}",
+            f"{change(r['others_low'])}{NBSP}to{NBSP}{change(r['others_high'])}",
             f"± {r['margin']:.1f}",
             "yes" if abs(r["gap"] - r["others_mean"]) > r["margin"] else "no",
         ]
@@ -150,14 +152,14 @@ def hours(tables: Tables) -> str:
                 )
                 cells.append(change(analysis.by_half_year(gaps)[name]))
             rows.append(cells)
-    return markdown(["", *(f">{a}–{b} h" for a, b in BLOCKS_OF_HOURS)], rows)
+    return markdown(["", *(f">{a}–{b}{NBSP}h" for a, b in BLOCKS_OF_HOURS)], rows)
 
 
 def robustness(tables: Tables) -> str:
     names = [name for name in NAMES if name in tables["robustness"][0]]
     rows = [[r["way"][0].upper() + r["way"][1:], *(change(r[name]) for name in names)] for r in tables["robustness"]]
     rows[0] = [f"**{cell}**" for cell in rows[0]]
-    return markdown(["Way of measuring", *(f">{name}" for name in names)], rows)
+    return markdown(["Way of measuring", *(f">{name.replace(' ', NBSP)}" for name in names)], rows)
 
 
 def correlation(pairs: Sequence[tuple[float, float]]) -> float:
