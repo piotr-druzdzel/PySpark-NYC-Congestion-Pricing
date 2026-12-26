@@ -1,0 +1,68 @@
+[project]
+name = "congestion"
+version = "1.0.0"
+description = "Did New York's congestion charge make traffic faster? A billion taxi and app trips, compared with PySpark."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "Piotr Drużdżel" }]
+requires-python = ">=3.12"
+dependencies = [
+    "certifi>=2026.1",
+    "matplotlib>=3.11",
+    "numpy>=2.4",
+    "pyshp>=3.2",
+    "pyspark>=4.3,<5",
+]
+
+[project.scripts]
+congestion = "congestion.cli:main"
+
+[dependency-groups]
+dev = ["duckdb>=2.0", "mypy>=2.5", "pyarrow>=27", "pytest>=9.2", "ruff>=0.17"]
+
+[build-system]
+requires = ["uv_build>=0.9,<1"]
+build-backend = "uv_build"
+
+[tool.ruff]
+line-length = 130
+src = ["src", "tests", "tools"]
+
+[tool.ruff.lint]
+select = [
+    "E", "W", # pycodestyle
+    "F",      # pyflakes: unused imports, undefined names
+    "I",      # import sorting
+    "B",      # bugbear: likely bugs
+    "UP",     # modern syntax for the target Python
+    "SIM",    # simplifications
+    "C4",     # comprehensions
+    "PTH",    # pathlib instead of os.path
+    "S",      # security (bandit)
+    "BLE",    # blind `except:`
+    "T20",    # stray print()
+    "PLC0415", # imports inside functions only on purpose
+    "RUF",    # ruff-specific
+]
+ignore = ["RUF001", "RUF002", "RUF003"] # – and − are meant
+
+[tool.ruff.lint.per-file-ignores]
+"src/congestion/cli.py" = ["T20"]     # a command line prints
+"src/congestion/download.py" = ["S310"] # the addresses are constants of the module
+"tools/**" = ["T20", "S310"]
+"tests/**" = ["S101", "S311"]         # tests are made of asserts, and their chance is not a secret
+
+[tool.mypy]
+strict = true
+files = ["src", "tests", "tools"]
+warn_unreachable = true
+
+[[tool.mypy.overrides]]
+module = ["shapefile", "pyarrow.*"]
+ignore_missing_imports = true
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["tests"]
+addopts = "-ra --strict-markers --strict-config"

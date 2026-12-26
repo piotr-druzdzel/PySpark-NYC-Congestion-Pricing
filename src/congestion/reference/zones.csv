@@ -1,0 +1,264 @@
+zone,borough,name,kind,miles,part
+1,EWR,Newark Airport,airport,7.02,0
+2,Queens,Jamaica Bay,free,8.39,10
+3,Bronx,Allerton/Pelham Gardens,free,8.73,16
+4,Manhattan,Alphabet City,charged,0.00,0
+5,Staten Island,Arden Heights,free,12.64,1
+6,Staten Island,Arrochar/Fort Wadsworth,free,6.73,1
+7,Queens,Astoria,free,1.16,13
+8,Queens,Astoria Park,free,2.05,13
+9,Queens,Auburndale,free,8.50,15
+10,Queens,Baisley Park,free,9.15,10
+11,Brooklyn,Bath Beach,free,5.93,1
+12,Manhattan,Battery Park,charged,0.00,0
+13,Manhattan,Battery Park City,charged,0.00,0
+14,Brooklyn,Bay Ridge,free,3.98,1
+15,Queens,Bay Terrace/Fort Totten,free,8.22,15
+16,Queens,Bayside,free,8.62,15
+17,Brooklyn,Bedford,free,1.22,4
+18,Bronx,Bedford Park,free,7.62,14
+19,Queens,Bellerose,free,11.27,12
+20,Bronx,Belmont,free,7.37,14
+21,Brooklyn,Bensonhurst East,free,6.06,2
+22,Brooklyn,Bensonhurst West,free,5.11,1
+23,Staten Island,Bloomfield/Emerson Hill,free,8.31,1
+24,Manhattan,Bloomingdale,free,2.37,7
+25,Brooklyn,Boerum Hill,free,1.09,2
+26,Brooklyn,Borough Park,free,4.01,1
+27,Queens,Breezy Point/Fort Tilden/Riis Beach,free,10.53,9
+28,Queens,Briarwood/Jamaica Hills,free,7.56,12
+29,Brooklyn,Brighton Beach,free,7.89,3
+30,Queens,Broad Channel,free,10.53,10
+31,Bronx,Bronx Park,free,7.19,16
+32,Bronx,Bronxdale,free,8.24,16
+33,Brooklyn,Brooklyn Heights,free,0.27,5
+34,Brooklyn,Brooklyn Navy Yard,free,0.26,5
+35,Brooklyn,Brownsville,free,4.12,9
+36,Brooklyn,Bushwick North,free,2.21,11
+37,Brooklyn,Bushwick South,free,1.65,9
+38,Queens,Cambria Heights,free,11.80,10
+39,Brooklyn,Canarsie,free,5.43,9
+40,Brooklyn,Carroll Gardens,free,1.14,1
+41,Manhattan,Central Harlem,free,2.57,7
+42,Manhattan,Central Harlem North,free,3.38,8
+43,Manhattan,Central Park,edge,0.00,0
+44,Staten Island,Charleston/Tottenville,free,14.18,1
+45,Manhattan,Chinatown,charged,0.00,0
+46,Bronx,City Island,free,10.39,16
+47,Bronx,Claremont/Bathgate,free,5.60,13
+48,Manhattan,Clinton East,charged,0.00,0
+49,Brooklyn,Clinton Hill,free,1.10,4
+50,Manhattan,Clinton West,charged,0.00,0
+51,Bronx,Co-Op City,free,9.80,16
+52,Brooklyn,Cobble Hill,free,0.86,1
+53,Queens,College Point,free,5.07,15
+54,Brooklyn,Columbia Street,free,0.52,1
+55,Brooklyn,Coney Island,free,8.06,2
+56,Queens,Corona,free,4.86,12
+57,Queens,Corona,free,5.41,15
+58,Bronx,Country Club,free,8.71,16
+59,Bronx,Crotona Park,free,6.12,13
+60,Bronx,Crotona Park East,free,5.80,13
+61,Brooklyn,Crown Heights North,free,2.25,4
+62,Brooklyn,Crown Heights South,free,2.80,3
+63,Brooklyn,Cypress Hills,free,4.42,9
+64,Queens,Douglaston,free,10.49,15
+65,Brooklyn,Downtown Brooklyn/MetroTech,free,0.58,2
+66,Brooklyn,DUMBO/Vinegar Hill,free,0.27,5
+67,Brooklyn,Dyker Heights,free,4.59,1
+68,Manhattan,East Chelsea,charged,0.00,0
+69,Bronx,East Concourse/Concourse Village,free,4.44,13
+70,Queens,East Elmhurst,free,4.35,15
+71,Brooklyn,East Flatbush/Farragut,free,4.12,3
+72,Brooklyn,East Flatbush/Remsen Village,free,4.08,9
+73,Queens,East Flushing,free,7.25,15
+74,Manhattan,East Harlem North,free,2.52,7
+75,Manhattan,East Harlem South,free,1.86,7
+76,Brooklyn,East New York,free,4.68,9
+77,Brooklyn,East New York/Pennsylvania Avenue,free,4.58,9
+78,Bronx,East Tremont,free,6.68,14
+79,Manhattan,East Village,charged,0.00,0
+80,Brooklyn,East Williamsburg,free,1.10,5
+81,Bronx,Eastchester,free,9.66,16
+82,Queens,Elmhurst,free,3.60,11
+83,Queens,Elmhurst/Maspeth,free,2.95,11
+84,Staten Island,Eltingville/Annadale/Prince's Bay,free,12.59,1
+85,Brooklyn,Erasmus,free,4.08,3
+86,Queens,Far Rockaway,free,12.64,10
+87,Manhattan,Financial District North,charged,0.00,0
+88,Manhattan,Financial District South,charged,0.00,0
+89,Brooklyn,Flatbush/Ditmas Park,free,3.91,3
+90,Manhattan,Flatiron,charged,0.00,0
+91,Brooklyn,Flatlands,free,5.46,3
+92,Queens,Flushing,free,6.28,15
+93,Queens,Flushing Meadows-Corona Park,free,5.14,12
+94,Bronx,Fordham South,free,7.23,14
+95,Queens,Forest Hills,free,5.48,12
+96,Queens,Forest Park/Highland Park,free,4.18,11
+97,Brooklyn,Fort Greene,free,0.80,2
+98,Queens,Fresh Meadows,free,8.63,12
+99,Staten Island,Freshkills Park,free,10.48,1
+100,Manhattan,Garment District,charged,0.00,0
+101,Queens,Glen Oaks,free,12.08,15
+102,Queens,Glendale,free,4.21,11
+103,Manhattan,Governor's Island/Ellis Island/Liberty Island,free,1.60,0
+104,Manhattan,Governor's Island/Ellis Island/Liberty Island,free,1.06,0
+105,Manhattan,Governor's Island/Ellis Island/Liberty Island,free,0.46,1
+106,Brooklyn,Gowanus,free,1.75,1
+107,Manhattan,Gramercy,charged,0.00,0
+108,Brooklyn,Gravesend,free,7.35,2
+109,Staten Island,Great Kills,free,11.22,1
+110,Staten Island,Great Kills Park,free,11.50,1
+111,Brooklyn,Green-Wood Cemetery,free,2.91,1
+112,Brooklyn,Greenpoint,free,0.45,5
+113,Manhattan,Greenwich Village North,charged,0.00,0
+114,Manhattan,Greenwich Village South,charged,0.00,0
+115,Staten Island,Grymes Hill/Clifton,free,5.89,1
+116,Manhattan,Hamilton Heights,free,3.93,8
+117,Queens,Hammels/Arverne,free,11.88,10
+118,Staten Island,Heartland Village/Todt Hill,free,7.44,1
+119,Bronx,Highbridge,free,4.87,8
+120,Manhattan,Highbridge Park,free,4.84,8
+121,Queens,Hillcrest/Pomonok,free,7.66,12
+122,Queens,Hollis,free,10.24,12
+123,Brooklyn,Homecrest,free,6.51,3
+124,Queens,Howard Beach,free,6.59,10
+125,Manhattan,Hudson Sq,charged,0.00,0
+126,Bronx,Hunts Point,free,4.38,13
+127,Manhattan,Inwood,free,6.81,14
+128,Manhattan,Inwood Hill Park,free,7.32,8
+129,Queens,Jackson Heights,free,3.09,15
+130,Queens,Jamaica,free,8.32,12
+131,Queens,Jamaica Estates,free,9.05,12
+132,Queens,JFK Airport,airport,8.29,0
+133,Brooklyn,Kensington,free,3.95,2
+134,Queens,Kew Gardens,free,6.85,12
+135,Queens,Kew Gardens Hills,free,6.49,12
+136,Bronx,Kingsbridge Heights,free,7.21,14
+137,Manhattan,Kips Bay,charged,0.00,0
+138,Queens,LaGuardia Airport,airport,3.69,0
+139,Queens,Laurelton,free,11.59,10
+140,Manhattan,Lenox Hill East,edge,0.00,0
+141,Manhattan,Lenox Hill West,edge,0.00,0
+142,Manhattan,Lincoln Square East,edge,0.00,0
+143,Manhattan,Lincoln Square West,edge,0.00,0
+144,Manhattan,Little Italy/NoLiTa,charged,0.00,0
+145,Queens,Long Island City/Hunters Point,free,0.25,6
+146,Queens,Long Island City/Queens Plaza,free,0.88,6
+147,Bronx,Longwood,free,4.61,13
+148,Manhattan,Lower East Side,charged,0.00,0
+149,Brooklyn,Madison,free,6.72,3
+150,Brooklyn,Manhattan Beach,free,8.37,3
+151,Manhattan,Manhattan Valley,free,1.93,7
+152,Manhattan,Manhattanville,free,3.39,8
+153,Manhattan,Marble Hill,free,8.14,14
+154,Brooklyn,Marine Park/Floyd Bennett Field,free,7.37,9
+155,Brooklyn,Marine Park/Mill Basin,free,6.31,9
+156,Staten Island,Mariners Harbor,free,7.92,1
+157,Queens,Maspeth,free,2.59,11
+158,Manhattan,Meatpacking/West Village West,charged,0.00,0
+159,Bronx,Melrose South,free,4.31,13
+160,Queens,Middle Village,free,3.62,11
+161,Manhattan,Midtown Center,charged,0.00,0
+162,Manhattan,Midtown East,charged,0.00,0
+163,Manhattan,Midtown North,charged,0.00,0
+164,Manhattan,Midtown South,charged,0.00,0
+165,Brooklyn,Midwood,free,5.32,3
+166,Manhattan,Morningside Heights,free,2.56,7
+167,Bronx,Morrisania/Melrose,free,5.02,13
+168,Bronx,Mott Haven/Port Morris,free,3.47,13
+169,Bronx,Mount Hope,free,6.30,14
+170,Manhattan,Murray Hill,charged,0.00,0
+171,Queens,Murray Hill-Queens,free,6.99,15
+172,Staten Island,New Dorp/Midland Beach,free,9.21,1
+173,Queens,North Corona,free,4.47,15
+174,Bronx,Norwood,free,8.46,16
+175,Queens,Oakland Gardens,free,10.06,12
+176,Staten Island,Oakwood,free,10.29,1
+177,Brooklyn,Ocean Hill,free,3.51,9
+178,Brooklyn,Ocean Parkway South,free,5.41,2
+179,Queens,Old Astoria,free,1.35,6
+180,Queens,Ozone Park,free,6.35,10
+181,Brooklyn,Park Slope,free,1.73,2
+182,Bronx,Parkchester,free,7.21,16
+183,Bronx,Pelham Bay,free,8.68,16
+184,Bronx,Pelham Bay Park,free,9.09,16
+185,Bronx,Pelham Parkway,free,8.01,16
+186,Manhattan,Penn Station/Madison Sq West,charged,0.00,0
+187,Staten Island,Port Richmond,free,6.89,1
+188,Brooklyn,Prospect-Lefferts Gardens,free,3.34,3
+189,Brooklyn,Prospect Heights,free,1.90,4
+190,Brooklyn,Prospect Park,free,2.64,2
+191,Queens,Queens Village,free,10.83,12
+192,Queens,Queensboro Hill,free,6.52,12
+193,Queens,Queensbridge/Ravenswood,free,0.47,6
+194,Manhattan,Randalls Island,free,2.11,7
+195,Brooklyn,Red Hook,free,0.97,1
+196,Queens,Rego Park,free,4.79,11
+197,Queens,Richmond Hill,free,6.67,10
+198,Queens,Ridgewood,free,2.61,11
+199,Bronx,Rikers Island,free,4.14,15
+200,Bronx,Riverdale/North Riverdale/Fieldston,free,8.71,14
+201,Queens,Rockaway Park,free,11.07,10
+202,Manhattan,Roosevelt Island,free,0.17,6
+203,Queens,Rosedale,free,11.84,10
+204,Staten Island,Rossville/Woodrow,free,14.03,1
+205,Queens,Saint Albans,free,10.18,10
+206,Staten Island,Saint George/New Brighton,free,4.84,1
+207,Queens,Saint Michaels Cemetery/Woodside,free,2.94,13
+208,Bronx,Schuylerville/Edgewater Park,free,7.17,15
+209,Manhattan,Seaport,charged,0.00,0
+210,Brooklyn,Sheepshead Bay,free,7.67,3
+211,Manhattan,SoHo,charged,0.00,0
+212,Bronx,Soundview/Bruckner,free,5.93,15
+213,Bronx,Soundview/Castle Hill,free,5.81,15
+214,Staten Island,South Beach/Dongan Hills,free,7.65,1
+215,Queens,South Jamaica,free,8.75,10
+216,Queens,South Ozone Park,free,7.46,10
+217,Brooklyn,South Williamsburg,free,0.54,5
+218,Queens,Springfield Gardens North,free,10.23,10
+219,Queens,Springfield Gardens South,free,9.70,10
+220,Bronx,Spuyten Duyvil/Kingsbridge,free,8.12,14
+221,Staten Island,Stapleton,free,5.22,1
+222,Brooklyn,Starrett City,free,6.17,9
+223,Queens,Steinway,free,2.19,13
+224,Manhattan,Stuy Town/Peter Cooper Village,charged,0.00,0
+225,Brooklyn,Stuyvesant Heights,free,1.95,4
+226,Queens,Sunnyside,free,1.08,6
+227,Brooklyn,Sunset Park East,free,3.28,1
+228,Brooklyn,Sunset Park West,free,2.05,1
+229,Manhattan,Sutton Place/Turtle Bay North,charged,0.00,0
+230,Manhattan,Times Sq/Theatre District,charged,0.00,0
+231,Manhattan,TriBeCa/Civic Center,charged,0.00,0
+232,Manhattan,Two Bridges/Seward Park,charged,0.00,0
+233,Manhattan,UN/Turtle Bay South,charged,0.00,0
+234,Manhattan,Union Sq,charged,0.00,0
+235,Bronx,University Heights/Morris Heights,free,6.04,14
+236,Manhattan,Upper East Side North,free,0.90,6
+237,Manhattan,Upper East Side South,edge,0.00,0
+238,Manhattan,Upper West Side North,free,1.36,7
+239,Manhattan,Upper West Side South,free,0.65,7
+240,Bronx,Van Cortlandt Park,free,9.25,16
+241,Bronx,Van Cortlandt Village,free,8.10,14
+242,Bronx,Van Nest/Morris Park,free,7.18,16
+243,Manhattan,Washington Heights North,free,5.89,8
+244,Manhattan,Washington Heights South,free,4.82,8
+245,Staten Island,West Brighton,free,5.73,1
+246,Manhattan,West Chelsea/Hudson Yards,charged,0.00,0
+247,Bronx,West Concourse,free,4.04,8
+248,Bronx,West Farms/Bronx River,free,6.23,16
+249,Manhattan,West Village,charged,0.00,0
+250,Bronx,Westchester Village/Unionport,free,7.01,15
+251,Staten Island,Westerleigh,free,7.37,1
+252,Queens,Whitestone,free,6.59,15
+253,Queens,Willets Point,free,5.88,15
+254,Bronx,Williamsbridge/Olinville,free,9.08,16
+255,Brooklyn,Williamsburg (North Side),free,0.32,5
+256,Brooklyn,Williamsburg (South Side),free,0.34,5
+257,Brooklyn,Windsor Terrace,free,2.99,2
+258,Queens,Woodhaven,free,5.76,10
+259,Bronx,Woodlawn/Wakefield,free,10.35,16
+260,Queens,Woodside,free,2.55,11
+261,Manhattan,World Trade Center,charged,0.00,0
+262,Manhattan,Yorkville East,free,1.00,6
+263,Manhattan,Yorkville West,free,1.00,6

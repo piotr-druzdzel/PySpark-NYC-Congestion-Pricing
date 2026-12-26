@@ -1,0 +1,11 @@
+what,apps,yellow
+raw bytes,22695836530,2812582970
+all trips,927436114,166148041
+missing value,0,0
+refund or cancelled,0,2176973
+dated in another month,0,1550
+zone unknown or outside of the city,40263023,1649608
+shorter than one minute,77468,2496282
+longer than four hours,7125,80582
+shorter than 0.1 miles,282749,3348532
+speed below 0.5 or above 80 mph,7225,44196
